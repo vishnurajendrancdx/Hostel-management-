@@ -1,1 +1,0 @@
-# HostelIQ App Package
